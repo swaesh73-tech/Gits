@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>git configuration in terminal</h2>
+    <h3>For username we code in terminal like this:
+            git config --global user.name 'username'
+    </h3>
+
+    <h3>For email we code in terminal like this:
+            git config --global user.email 'email'
+    </h3>
+
+    <h3>To assign branch
+            git config --global init.defaultBranch main
+    </h3>
+
+    <h3>git init
+            if we tye this we get
+                Initialized empty Git repository in C:/Users/Administrator/vscode/java/oops/oops/git/.git/
+
+                here .git is not visible but in this .git it stores what developers change in their code it stores here
+    </h3>
+
+    <h3>Check status
+                It means if we enter "git status" we can see what are the files added into the git
+    </h3>
+    <h3>How to add files into git
+                code is : git add filename.extension
+                ex: readme.js
+    </h3>
+
+    <h3>How to commit
+                git commit -m 'filename or whatever name'
+    </h3>
+
+    <h3>we can check what happens after commit using this code
+                git log
+    </h3>
+
+    <h3>drawback of git add
+                if the file is 1 or 2 we can add manually each each file
+                maybe there is n number of files need to add it takes more time so use:
+                        git add .
+                If we enter this code all files are added in git
+                once we entered we need to code this:
+                        git commit
+    </h3>
+</body>
+</html>
